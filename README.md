@@ -7,7 +7,7 @@ Interested in **renewable energy systems**, **Python**, **workflow automation (n
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [semnan-robotics-challenges-webots](https://github.com/khalilierfan86-netizen/semnan-robotics-challenges-webots) | Webots R2025a controllers for all 6 challenges of the 1st National Robot Controller Design Competition (Semnan University) | Python, Webots, OpenCV |
+| [semnan-robotics-challenges-webots](https://github.com/khalilierfan86-netizen/semnan-robotics-challenges-webots) | Joint Webots R2025a controllers for all 6 Semnan University competition challenges (Team BI_ENERGY — co-led with [@0antuosh0-create](https://github.com/0antuosh0-create)) | Python, Webots, OpenCV |
 | [notes-app](https://github.com/khalilierfan86-netizen/notes-app) | Desktop notes app with edit, undo, delete, and persistent JSON storage | Python, PySide6 |
 | [sales-order-summary-n8n](https://github.com/khalilierfan86-netizen/sales-order-summary-n8n) | Automated sales order summary workflow triggered by Google Sheets | n8n, OpenAI, Gmail |
 | [alarm-clock](https://github.com/khalilierfan86-netizen/alarm-clock) | Dark-themed desktop digital clock and alarm app with input validation | Python, Tkinter |
